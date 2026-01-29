@@ -1,0 +1,5 @@
+[
+  { "title": "The Witcher 3", "genre": "RPG", "rating": 9.8, "price": 30, "releaseYear": 2015 },
+  { "title": "FIFA 24", "genre": "Sports", "rating": 8.5, "price": 50, "releaseYear": 2024 },
+  { "title": "Cyberpunk 2077", "genre": "RPG", "rating": 7.2, "price": 60, "releaseYear": 2020 }
+]
